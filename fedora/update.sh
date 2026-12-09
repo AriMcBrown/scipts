@@ -7,13 +7,13 @@ dnf distro-sync --refresh -y
 flatpak update --system -y
 
 case $after_update in
-  p|P)
+  p|P) #Power-off
     poweroff
     ;;
-  r|R)
+  r|R) #Reboot
     reboot
     ;;
-  *|n|N)
+  *|n|N) #Do nothing
     read -p "Updates finished."
     ;;
 esac
